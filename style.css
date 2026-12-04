@@ -1,0 +1,584 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8fa;
+    color: #44343b;
+}
+
+header {
+    background: linear-gradient(135deg, #e8a9bd, #bd718f);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+nav a {
+    color: #a94f70;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d18a32;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+h2 {
+    color: #b45f7e;
+    margin-bottom: 18px;
+}
+
+.bienvenida {
+    text-align: center;
+    padding: 55px 25px;
+    background-color: #f9e7ed;
+}
+
+.bienvenida p {
+    line-height: 1.7;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #e5c4d0;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #bd718f;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover {
+    background-color: #a65375;
+}
+
+footer {
+    background-color: #493640;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* =================================
+   MEJORA VISUAL DE GLAMOURCITAS
+================================= */
+
+body {
+    background-color: #fff8fa;
+    color: #49343d;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #d982a0, #b95d7c);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+nav {
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(80, 40, 55, 0.08);
+}
+
+nav a {
+    color: #a64d6c;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #d982a0;
+}
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #a64d6c;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #bd6886;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #93445f;
+    transform: translateY(-2px);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #e5c4d0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #bd6886;
+    box-shadow: 0 0 5px rgba(189, 104, 134, 0.2);
+}
+
+#lista-citas {
+    background-color: white;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(80, 40, 55, 0.08);
+}
+
+#resultados-citas > div {
+    background-color: #fff8fa;
+    border-left: 4px solid #bd6886;
+}
+
+footer {
+    background-color: #563d48;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 45px;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+    #servicios {
+    grid-template-columns: 1fr;
+}
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    #lista-citas {
+        padding: 15px;
+    }
+
+    button {
+        margin-bottom: 8px;
+    }
+}
+
+
+
+/* TARJETAS DE SERVICIOS */
+
+/* DISTRIBUCIÓN DE LAS TARJETAS DE SERVICIOS */
+
+#lista-servicios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto;
+    box-sizing: border-box;
+}
+
+#lista-servicios > div {
+    background-color: #ffffff;
+    border: 1px solid #f0d8e1;
+    border-radius: 16px;
+    padding: 30px 20px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 5px 15px rgba(120, 65, 85, 0.08);
+    transition: 0.3s;
+}
+
+#lista-servicios > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(120, 65, 85, 0.15);
+}
+
+#lista-servicios h3 {
+    color: #a64d6c;
+    margin-bottom: 10px;
+}
+
+#lista-servicios p {
+    color: #765563;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+
+@media (max-width: 600px) {
+    #lista-servicios {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+#servicios > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(120, 65, 85, 0.15);
+}
+
+#servicios h3 {
+    color: #a64d6c;
+    margin-bottom: 10px;
+}
+
+#servicios p {
+    color: #765563;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+/* FORMULARIO DE RESERVAS */
+
+#citas {
+    background-color: #fff0f4;
+    padding: 35px 20px;
+    margin: 45px auto;
+    border-radius: 18px;
+}
+
+#citas h2 {
+    text-align: center;
+    color: #a64d6c;
+    margin-bottom: 25px;
+}
+
+#formulario-cita {
+    background-color: #ffffff;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #f0d8e1;
+    box-shadow: 0 5px 20px rgba(120, 65, 85, 0.08);
+    box-sizing: border-box;
+}
+
+#formulario-cita label {
+    display: block;
+    color: #765563;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+#formulario-cita input,
+#formulario-cita select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #e5c4d0;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+#formulario-cita button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 14px;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    #formulario-cita {
+        padding: 20px;
+    }
+}
+
+
+/* AGENDA DE CITAS */
+
+#lista-citas {
+    background-color: #fff0f4;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 18px;
+    max-width: 950px;
+    box-sizing: border-box;
+}
+
+#lista-citas h2 {
+    text-align: center;
+    color: #a64d6c;
+    margin-bottom: 25px;
+}
+
+#buscar-cita {
+    display: block;
+    max-width: 500px;
+    margin: 0 auto 25px;
+    padding: 14px;
+    border: 1px solid #e5c4d0;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+#resultados-citas > div {
+    background-color: #ffffff;
+    border: 1px solid #f0d8e1;
+    border-left: 5px solid #bd6886;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 4px 12px rgba(120, 65, 85, 0.07);
+}
+
+#resultados-citas h3 {
+    color: #a64d6c;
+    margin-top: 0;
+}
+
+#resultados-citas p {
+    color: #765563;
+    line-height: 1.8;
+}
+
+#resultados-citas button {
+    margin: 5px;
+}
+
+@media (max-width: 600px) {
+    #lista-citas {
+        padding: 18px;
+    }
+
+    #resultados-citas button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+
+/* ENCABEZADO Y NAVEGACIÓN */
+
+header {
+    background: linear-gradient(135deg, #d982a0, #a94e70);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 4px solid #e9bd9d;
+}
+
+header h1 {
+    font-size: 40px;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+}
+
+header p {
+    font-size: 17px;
+    margin: 0;
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 17px 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(80, 40, 55, 0.08);
+    position: relative;
+    z-index: 10;
+}
+
+nav a {
+    display: inline-block;
+    color: #a64d6c;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d982a0;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+}
+
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: linear-gradient(135deg, #563d48, #754d60);
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 50px;
+    border-top: 4px solid #e9bd9d;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+footer a {
+    color: #ffdce7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 600px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    main {
+        width: 100%;
+        padding: 0 12px;
+        box-sizing: border-box;
+    }
+
+    #lista-servicios {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    #citas {
+        padding: 20px 12px;
+    }
+
+    #formulario-cita {
+        width: 100%;
+        padding: 20px;
+    }
+
+    #lista-citas {
+        width: 100%;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}
+
+
+
+

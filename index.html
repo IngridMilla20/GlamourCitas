@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlamourCitas | Nails & Beauty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GlamourCitas</h1>
+        <p>Nails & Beauty</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#citas">Reservar cita</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+        <section id="inicio" class="bienvenida">
+            <h2>¡Bienvenida a GlamourCitas!</h2>
+            <p>
+                Tu belleza merece tiempo y atención.
+                Reserva tu cita de manera fácil y rápida.
+            </p>
+        </section>
+
+        <section id="servicios">
+            <h2>Nuestros servicios</h2>
+            <div id="lista-servicios"></div>
+        </section>
+
+        <section id="citas">
+            <h2>Reserva tu cita</h2>
+
+            <form id="formulario-cita">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" required>
+
+                <label for="servicio">Servicio:</label>
+                <select id="servicio" required>
+                    <option value="">Selecciona un servicio</option>
+                </select>
+
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" required>
+
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" required>
+
+                <button type="submit">Reservar cita</button>
+            </form>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <p>Nails & Beauty</p>
+            <p>San Juan Guarita, Lempira</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 GlamourCitas - Nails & Beauty</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
